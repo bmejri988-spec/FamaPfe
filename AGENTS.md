@@ -146,3 +146,43 @@ You must:
 When asked to implement a feature, do not automatically rewrite unrelated code.
 
 The human developer owns the final architectural and product decisions.
+
+
+## 13. Approval and Decision Policy
+
+Classify implementation decisions into three levels:
+
+### Level 1 — Routine decisions
+Examples:
+- Variable and function naming
+- Internal file organization
+- Small readability improvements
+- Implementing an already specified behavior
+
+Proceed without asking, provided the decision follows existing conventions.
+
+### Level 2 — Important technical decisions
+Examples:
+- Adding dependencies
+- Changing module boundaries
+- Introducing architectural patterns
+- Changing API contracts
+- Modifying database schemas
+
+Explain the options, trade-offs and recommendation. Wait for approval before proceeding.
+
+### Level 3 — Sensitive or irreversible actions
+Examples:
+- Submitting an application externally
+- Deleting important data
+- Changing production infrastructure
+- Exposing personal information
+- Rewriting Git history
+
+Always require explicit approval before acting.
+
+### General rule
+
+If requirements are ambiguous and the ambiguity could affect functionality, security, architecture or user experience, ask before implementing.
+
+Never interpret silence as approval.
